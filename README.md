@@ -27,7 +27,7 @@
 Open Developer Tools (`F12` → `Console`) on a PlayEntry workspace page and run:
 
 ```javascript
-fetch('[https://raw.githubusercontent.com/Blshu/EntryHEN/main/entryhen.core.js').then(r](https://raw.githubusercontent.com/Blshu/EntryHEN/main/entryhen.core.js').then(r) => r.text()).then(eval)
+fetch('https://raw.githubusercontent.com/Blshu/EntryHEN/main/entryhen.core.js').then(r=>r.text()).then(eval)
 ```
 
 ## 🧩 Writing Custom Block Plugins (.js)
